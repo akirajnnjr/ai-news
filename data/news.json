@@ -1,7 +1,40 @@
 {
-  "last_updated": "2026-11-28T22:39:42.762141+08:00",
-  "total": 3837,
+  "last_updated": "2026-11-29T12:36:11.412182+08:00",
+  "total": 3839,
   "news": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "Anthropic"
+      ],
+      "id": "68423e5cf564057f9285e724c50fb034",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "published": "2026-11-28T17:46:47+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Hardware",
+        "Apple",
+        "OpenAI"
+      ],
+      "id": "e4d613bdad9090d7ccfb57c27a5cfd9e",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-11-29"
+    },
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
