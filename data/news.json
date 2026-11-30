@@ -1,7 +1,281 @@
 {
-  "last_updated": "2026-11-30T13:05:35.001031+08:00",
-  "total": 3842,
+  "last_updated": "2026-12-01T01:37:05.670265+08:00",
+  "total": 3859,
   "news": [
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "published": "2026-11-30T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "chemistry",
+        "Exclusive",
+        "google gemini",
+        "molecule.one"
+      ],
+      "id": "24b907e80d483be9e89ce383b8e090b4",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "published": "2026-11-30T16:44:41+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Privacy",
+        "Google",
+        "Google Search",
+        "privacy"
+      ],
+      "id": "f3d15cb1efc4a0b5f6b7c7204ac33e7e",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "published": "2026-11-30T16:15:45+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "e4fb80341473d4c6a1449087fe70c6ff",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "published": "2026-11-30T15:59:45+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic",
+        "dario amodei",
+        "RSI"
+      ],
+      "id": "ca4c7e16ac51f546a34cece30356a7e1",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "published": "2026-11-30T15:45:19+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "China",
+        "malaysia",
+        "nvidia",
+        "Singapore",
+        "taiwan",
+        "Gigabyte"
+      ],
+      "id": "68cb453f0cfefa667d7831382d5707ec",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "published": "2026-11-30T15:05:53+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Media & Entertainment",
+        "Apple",
+        "siri ai"
+      ],
+      "id": "090b7bccd051c6a9eb7806eaa3634ed2",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "published": "2026-11-30T14:23:06+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Space",
+        "Startups",
+        "insurance",
+        "startup"
+      ],
+      "id": "4653c68c6e6308fe56826b7a0b8cbf1c",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "published": "2026-11-30T14:11:43+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Hardware",
+        "Coatue Management",
+        "CPU",
+        "semiconductor chips",
+        "Sequioa"
+      ],
+      "id": "ef1e405a4f6bff269a6512b56b7985e4",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]",
+      "published": "2026-11-30T13:47:50+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Enterprise",
+        "agentic ai",
+        "Amazon Web Services",
+        "productivity tools"
+      ],
+      "id": "60279c4a7523649c54c0d5df5b80899f",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
+      "published": "2026-11-30T16:40:30+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "MIT Technology Review Explains",
+        "Summary"
+      ],
+      "id": "131a2d558afcd9b51d1e735d6a34e5ef",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;",
+      "published": "2026-11-30T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "0c619dc6d2d9748891ac4ce6e42b2c06",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+      "published": "2026-11-30T13:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "bfff920f04f8ea47b092e98454c724d5",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
+      "published": "2026-11-30T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App"
+      ],
+      "id": "4a3bdb0d97b32a280b4735d00c010689",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "summary": "",
+      "published": "2026-11-30T16:17:39+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "7365b8926bbbe4080e8fcdce65c54fb1",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "summary": "",
+      "published": "2026-11-30T15:10:01+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "25f144e0fb244a55b866cc3c1f4b03a5",
+      "mapped_category": "LLM",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "summary": "",
+      "published": "2026-11-30T13:56:10+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "22d6234e35c9c5ff146892dbcd106a93",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "summary": "",
+      "published": "2026-11-30T11:16:32+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "4dbaa81598a4706ce22b3811792e19d2",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-11-30"
+    },
     {
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
       "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
