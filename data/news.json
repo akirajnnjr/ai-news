@@ -1,7 +1,172 @@
 {
-  "last_updated": "2026-12-01T01:37:05.670265+08:00",
-  "total": 3859,
+  "last_updated": "2026-12-01T21:00:54.955879+08:00",
+  "total": 3869,
   "news": [
+    {
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "published": "2026-11-30T23:29:26+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "microsoft",
+        "software",
+        "vmware"
+      ],
+      "id": "0b0fe57e7d0cdab8c57523428f1bd3f4",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "published": "2026-11-30T20:13:36+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "AI",
+        "Biz & IT",
+        "agentic AI",
+        "Amazon",
+        "Amazon Web Services",
+        "generative ai",
+        "software"
+      ],
+      "id": "73ffbd7264b7bfb921950e76a3d5bc3c",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "published": "2026-12-01T08:30:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Startups",
+        "AI",
+        "ai models"
+      ],
+      "id": "8db21c52b2f4d197e072596dbaf140f3",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Venture",
+        "General Catalyst",
+        "Private Equity",
+        "roll up"
+      ],
+      "id": "4c7465e3d9e0bc998cb70a8452f8720a",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "published": "2026-11-30T21:17:40+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "sam altman",
+        "OpenAI",
+        "greg brockman",
+        "ai safety"
+      ],
+      "id": "c6ad67448680284de5da86843c17280e",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "published": "2026-11-30T20:09:28+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "OpenAI"
+      ],
+      "id": "acd6906d6a9a6a9f707440c2b8e77d87",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "published": "2026-12-01T12:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "1dc831bda624a0c355e4bc58e0dd04cf",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who&#8230;",
+      "published": "2026-12-01T10:25:16+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "Summary"
+      ],
+      "id": "3525699842eb4abc8ef8e2a9e7e02b89",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+      "published": "2026-11-30T18:19:07+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "The Algorithm"
+      ],
+      "id": "da7d7209858f2557954defc05d4a4655",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "summary": "",
+      "published": "2026-11-30T22:15:02+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "192e97361d7c894c072d5bb037dc389c",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-01"
+    },
     {
       "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
