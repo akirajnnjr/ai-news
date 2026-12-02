@@ -1,7 +1,222 @@
 {
-  "last_updated": "2026-12-02T08:35:21.989262+08:00",
-  "total": 3888,
+  "last_updated": "2026-12-03T03:09:31.692531+08:00",
+  "total": 3901,
   "news": [
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "published": "2026-12-02T17:02:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "ai coding",
+        "conference"
+      ],
+      "id": "8feca21a5b516f4c353848387f939152",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "published": "2026-12-02T16:55:23+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Enterprise",
+        "Government & Policy",
+        "AI chips",
+        "China",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "95747d090bc62769160b9bb1f6ee970b",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "published": "2026-12-02T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Social",
+        "Instagram"
+      ],
+      "id": "1e9107a3d2656747d0b59a67eb477d05",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "published": "2026-12-02T14:35:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "dots",
+        "OpenAI",
+        "ChatGPT"
+      ],
+      "id": "935076eec52d7dbb9be65baf47b25d5c",
+      "mapped_category": "LLM",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Enterprise",
+        "TC",
+        "AI",
+        "Amazon",
+        "AWS",
+        "Anthropic",
+        "Claude"
+      ],
+      "id": "a649d103012d939a509336134c0cc3c1",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "published": "2026-12-02T13:01:50+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Accenture",
+        "Jio Platforms",
+        "Mukesh Ambani",
+        "reliance jio"
+      ],
+      "id": "560b6ad52ba1557c3f2f2762fc490970",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Transportation",
+        "AI",
+        "Uber",
+        "Motional"
+      ],
+      "id": "b382732c910e6c9d249e0d59f68faa1c",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Startups",
+        "AI",
+        "Bessemer Venture Partners",
+        "Index Ventures",
+        "Sequoia Capital",
+        "Exclusive",
+        "AI agents"
+      ],
+      "id": "1fae24a864675a741e931f721f9d3031",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are&#8230;",
+      "published": "2026-12-02T17:01:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Climate change and energy",
+        "App",
+        "Summary",
+        "The Spark"
+      ],
+      "id": "13791c10b1840c29bc9f2ab5da7e727a",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+      "published": "2026-12-02T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "bb2bba43f9093924a47a089a94ec7c45",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;",
+      "published": "2026-12-02T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Roundtables",
+        "Subscriber-Only Stories"
+      ],
+      "id": "26298168607d623bc5a097e132512f70",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "summary": "",
+      "published": "2026-12-02T15:59:23+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "4e9c7b8fbd454bd3d65f9a32b58f7c89",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "summary": "",
+      "published": "2026-12-02T15:06:47+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "de3271ef669194d1811add4f27697c17",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-02"
+    },
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
