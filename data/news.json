@@ -1,7 +1,257 @@
 {
-  "last_updated": "2026-12-03T13:46:26.924389+08:00",
-  "total": 3906,
+  "last_updated": "2026-12-04T06:48:25.640627+08:00",
+  "total": 3921,
   "news": [
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "published": "2026-12-03T19:28:02+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "Policy",
+        "Security",
+        "cryptography",
+        "encryption",
+        "National Security Agency",
+        "quantum computing"
+      ],
+      "id": "dfe82841bb4fd3ffe9297bd1284ad4cb",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "2026-12-03T22:22:38+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "emergent",
+        "Google",
+        "Google Ads",
+        "Replit",
+        "vibe coding"
+      ],
+      "id": "2304f4169379b04939aaed9889c5ec4e",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-03T19:59:55+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI"
+      ],
+      "id": "46fbf590378c70ef3de11433f2cd891e",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-03T19:52:11+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "fb633faa87bc5c09d5b4faffb88e99a3",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "published": "2026-12-03T17:36:34+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "a1ba9a8e179e09523f9276ce3f5516e7",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "published": "2026-12-03T16:40:08+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "AI chips",
+        "In Brief",
+        "Jensen Huang",
+        "Megaspeed",
+        "nvidia"
+      ],
+      "id": "810162d612d77ed3f0f5f76a4a0c909f",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "published": "2026-12-03T16:27:49+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Security",
+        "Startups",
+        "Aikido",
+        "PSG"
+      ],
+      "id": "58a5308cf4243b353481a18889b0347d",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "published": "2026-12-03T15:48:02+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "AI chips",
+        "China",
+        "elizabeth warren",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "01e51e2d67f970e4fd1b2ac3f9f1d92e",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "published": "2026-12-03T15:17:42+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Arc browser",
+        "browsers"
+      ],
+      "id": "7dba59d335f7070dae5fef86113763d7",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "published": "2026-12-03T14:20:33+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Commerce",
+        "Automattic",
+        "design",
+        "websites",
+        "WordPress"
+      ],
+      "id": "eb32c0c1c312c9515a57929cb4f58dce",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "6808058c36440c561cd3e341b854ce35",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "0c9985ce93b951dea85b513959643899",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+      "published": "2026-12-03T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "8335df6afa77c9ad823fbd427737eaeb",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "published": "2026-12-03T15:55:32+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "d88b69406a3f0a0750a003448623b985",
+      "mapped_category": "LLM",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "summary": "",
+      "published": "2026-11-28T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "4caa69e400687ec6a6026fe6eb51090d",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-11-28"
+    },
     {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
