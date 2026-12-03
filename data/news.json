@@ -1,7 +1,80 @@
 {
-  "last_updated": "2026-12-03T03:09:31.692531+08:00",
-  "total": 3901,
+  "last_updated": "2026-12-03T13:46:26.924389+08:00",
+  "total": 3906,
   "news": [
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "published": "2026-12-03T02:10:36+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "TC",
+        "OpenAI"
+      ],
+      "id": "7dabbf044855c7041f44ab395e208c1b",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "published": "2026-12-02T20:46:53+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "bernie sanders"
+      ],
+      "id": "83f7513e7436a0b43b40b0a1bfc1ee7f",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "published": "2026-12-02T19:29:16+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "cybersecurity",
+        "In Brief",
+        "Perplexity"
+      ],
+      "id": "6f08fea0b832314eb66c33afbdf59813",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "",
+      "published": "2026-12-03T05:01:31+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "0ac63e0ae002c43420f679cc895dd461",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "summary": "",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "1d81f83e24e18414ba7402fa7e89e430",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-02"
+    },
     {
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
       "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
