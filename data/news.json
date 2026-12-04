@@ -1,7 +1,38 @@
 {
-  "last_updated": "2026-12-04T14:28:25.549828+08:00",
-  "total": 3924,
+  "last_updated": "2026-12-04T20:01:16.564256+08:00",
+  "total": 3926,
   "news": [
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Biotechnology and health",
+        "App",
+        "The Checkup"
+      ],
+      "id": "f4c0202f860a3eb72965c67d1d5ebf1a",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Space",
+        "App"
+      ],
+      "id": "bce34ad747c90c87fa22a4d04ca0e3d4",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-04"
+    },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
