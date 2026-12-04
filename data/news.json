@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-04T06:48:25.640627+08:00",
-  "total": 3921,
+  "last_updated": "2026-12-04T14:28:25.549828+08:00",
+  "total": 3924,
   "news": [
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "published": "2026-12-04T00:35:52+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Enterprise",
+        "Government & Policy",
+        "AI chips",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "99be11bca27ba4309874a59447300cb2",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "published": "2026-12-04T00:14:12+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI"
+      ],
+      "id": "68f01080d7d28fa6ecb3200011ba0fba",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "b41f08f488b637f02a568688c7ffd5e9",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-04"
+    },
     {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
