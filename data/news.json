@@ -1,7 +1,59 @@
 {
-  "last_updated": "2026-12-05T13:11:26.373262+08:00",
-  "total": 3934,
+  "last_updated": "2026-12-06T12:50:53.040029+08:00",
+  "total": 3937,
   "news": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "published": "2026-12-05T20:22:40+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Security",
+        "Anthropic",
+        "OpenAI",
+        "rsa"
+      ],
+      "id": "00333832e983bb8836a9910c0714a2b7",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "published": "2026-12-05T18:51:03+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Media & Entertainment",
+        "YouTube"
+      ],
+      "id": "3a1adfac57c7ca0c401fa9b3de522b33",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "published": "2026-12-05T16:45:11+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "435db3f7d3821f9ad4c506cddb80f062",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-06"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
