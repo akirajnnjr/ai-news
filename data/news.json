@@ -1,7 +1,74 @@
 {
-  "last_updated": "2026-12-06T12:50:53.040029+08:00",
-  "total": 3937,
+  "last_updated": "2026-12-07T13:10:53.556519+08:00",
+  "total": 3941,
   "news": [
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "published": "2026-12-06T21:42:49+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "vibe coding"
+      ],
+      "id": "f8e458ce7bab1660b73fec157cc06417",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "published": "2026-12-06T21:03:40+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Media & Entertainment",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "id": "e1b259184cc8ded427e481e6888fff9c",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "published": "2026-12-06T20:29:22+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "44ec612337f21f3f66f410874dd2acbb",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "published": "2026-12-06T16:32:36+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Media & Entertainment",
+        "Startups"
+      ],
+      "id": "6fdaff1353d8c82995f2ac37866368f2",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-07"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
