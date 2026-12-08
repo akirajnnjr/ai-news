@@ -1,7 +1,86 @@
 {
-  "last_updated": "2026-12-08T01:43:50.862818+08:00",
-  "total": 3948,
+  "last_updated": "2026-12-08T16:59:46.076655+08:00",
+  "total": 3953,
   "news": [
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "published": "2026-12-07T23:21:34+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "agents",
+        "DoorDash",
+        "instinct"
+      ],
+      "id": "370113a70837401acbd3dfa548e0c357",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "published": "2026-12-07T21:23:35+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "c6fab0bbe29f155cb7fbda665133be05",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "published": "2026-12-07T20:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "ai music",
+        "suno"
+      ],
+      "id": "677b73aa45b503d94927cb1bec5ec695",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+      "published": "2026-12-07T18:28:21+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "The Algorithm"
+      ],
+      "id": "2c0989a30aa978e7e13670b763283322",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "summary": "",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "9a0752ca76ac5c85332af7f8be511e87",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-08"
+    },
     {
       "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
