@@ -1,7 +1,264 @@
 {
-  "last_updated": "2026-12-09T16:32:55.320159+08:00",
-  "total": 3976,
+  "last_updated": "2026-12-10T03:32:23.615013+08:00",
+  "total": 3992,
   "news": [
+    {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "published": "2026-12-09T19:24:38+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "Backblaze",
+        "backup",
+        "cloud",
+        "cloud storage",
+        "privacy"
+      ],
+      "id": "1833efd12cd91078ec8092189046ed76",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "published": "2026-12-09T19:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Anthropic",
+        "Claude"
+      ],
+      "id": "bfbcae96ae4c488bb27aad35b1cd588a",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "published": "2026-12-09T17:50:19+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "ai agent",
+        "Messenger",
+        "Meta",
+        "muse"
+      ],
+      "id": "b88e36a4de53746b39a3adb9f478bac8",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "published": "2026-12-09T17:47:47+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "App",
+        "ChatGPT"
+      ],
+      "id": "a9db8aea93b736660cbd14f332d7c2a5",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "published": "2026-12-09T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Startups",
+        "AI",
+        "General Catalyst",
+        "Exclusive",
+        "a16z",
+        "fig",
+        "vibe coding"
+      ],
+      "id": "f5ab0709f551307a1976a6c5b72afe8c",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "published": "2026-12-09T16:30:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Real estate",
+        "AI data center",
+        "Chamath Palihapitiya",
+        "SpaceX"
+      ],
+      "id": "9bb516bc3c05d0a6b568c57ddeedcb4c",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "published": "2026-12-09T15:25:26+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "agents",
+        "Exclusive"
+      ],
+      "id": "c45a641fbceb46f889c318115313be13",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "published": "2026-12-09T14:30:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Google",
+        "workspace",
+        "agents"
+      ],
+      "id": "1b0c74f53380c1b12e153fb6c4436ea1",
+      "mapped_category": "LLM",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "published": "2026-12-09T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Amazon",
+        "bee"
+      ],
+      "id": "a91e220e52c2a06be080ada719a8e1df",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "summary": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]",
+      "published": "2026-12-09T12:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Robotics",
+        "Exclusive"
+      ],
+      "id": "2c22e0b74ec64acc7ee8bc996842cdd2",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+      "published": "2026-12-09T14:54:05+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "Summary"
+      ],
+      "id": "8bffa89bb46d6363f3b15d7211811208",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
+      "published": "2026-12-09T14:22:13+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "0d1f4d294aa35039b7b7034561f6465a",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;",
+      "published": "2026-12-09T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "d59558e8fe604c517def54cb6c9c45f6",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "summary": "",
+      "published": "2026-12-09T19:14:53+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "b1716f1253e0c76d7a834f61f9a5aa93",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "summary": "",
+      "published": "2026-12-09T17:04:49+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "823a1f35c5dbaea0fe34941c7252a7e6",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "summary": "",
+      "published": "2026-12-09T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "0c444d2783b1add8dc4bfeb7ba4e4b35",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
