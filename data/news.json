@@ -1,7 +1,194 @@
 {
-  "last_updated": "2026-12-09T01:20:17.754252+08:00",
-  "total": 3965,
+  "last_updated": "2026-12-09T16:32:55.320159+08:00",
+  "total": 3976,
   "news": [
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "published": "2026-12-08T19:44:47+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "AI",
+        "Biz & IT",
+        "Policy",
+        "Security",
+        "frontier",
+        "legislation",
+        "models"
+      ],
+      "id": "e172e7165ae2dcb8636d75438f653c4f",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "published": "2026-12-08T23:54:44+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Space",
+        "Transportation",
+        "SpaceX",
+        "Tesla"
+      ],
+      "id": "689db8998ac33aa0a963055f4273fb77",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "published": "2026-12-08T23:06:51+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "TC",
+        "Microsoft"
+      ],
+      "id": "7b2ca1b474ab3757434ff82034c4d48c",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "published": "2026-12-08T20:32:13+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "agentic ai",
+        "Enterprise"
+      ],
+      "id": "eb3ce7f47150c99876ee99b9e6f89942",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "published": "2026-12-08T20:08:46+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "TC",
+        "nvidia"
+      ],
+      "id": "31b94ffa9ed0b49cb0ff4ae9d6768a52",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "published": "2026-12-08T19:45:07+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Anthropic",
+        "Claude",
+        "encryption",
+        "OpenAI"
+      ],
+      "id": "42d6fa384fc083f456c70366061472b5",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "published": "2026-12-08T18:04:02+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Media & Entertainment",
+        "newsreader",
+        "RSS"
+      ],
+      "id": "45e3257a40c91adf37e70639567db112",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "published": "2026-12-08T18:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "TC",
+        "Adobe",
+        "AI design tools",
+        "canva"
+      ],
+      "id": "99361050d02438e5f45e1a01374d747c",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "published": "2026-12-08T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Hardware",
+        "Carl Pei",
+        "Meeting notetakers",
+        "nothing"
+      ],
+      "id": "c3155450e11f435fda2e0f2c6e52f453",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+      "published": "2026-12-08T17:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence"
+      ],
+      "id": "8b89cad0415bd9e309bbb72a761fa38f",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "summary": "",
+      "published": "2026-12-08T20:06:21+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "8d5e00338e0e72ac199c3eecf3375d1c",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-09"
+    },
     {
       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
