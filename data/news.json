@@ -1,7 +1,253 @@
 {
-  "last_updated": "2026-12-10T20:01:14.265302+08:00",
-  "total": 4002,
+  "last_updated": "2026-12-11T05:31:21.932508+08:00",
+  "total": 4018,
   "news": [
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "published": "2026-12-10T21:02:53+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "Security",
+        "NemesIIS",
+        "vulnerabilities",
+        "Windows"
+      ],
+      "id": "d1c99a2cf4ffcd3770ab1b79674409e7",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "published": "2026-12-10T21:20:03+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "136128ebb1eeeef6135c63c3f40e7faf",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "published": "2026-12-10T21:14:59+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "ai safety",
+        "Google"
+      ],
+      "id": "45455fdaf1b070fb0f60c781712946ed",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "published": "2026-12-10T18:49:39+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Chrome",
+        "gemini",
+        "Google"
+      ],
+      "id": "46ba075175e6125cf254810a42a586fe",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "published": "2026-12-10T16:39:55+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "ai agent",
+        "In Brief",
+        "instinct"
+      ],
+      "id": "186609de096cc42c4962c786e0114330",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "published": "2026-12-10T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Meta",
+        "muse"
+      ],
+      "id": "59ca0fa6d2518f3c66288e2531aa8b8b",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "published": "2026-12-10T15:20:13+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Startups",
+        "email"
+      ],
+      "id": "5a3d13f5cc53b82b3a5d04d55f521f3b",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "published": "2026-12-10T14:58:02+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "data centers",
+        "nvidia",
+        "Anthropic",
+        "nscale"
+      ],
+      "id": "52ae5c8c9134cc3084c1bc1419fccce3",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "published": "2026-12-10T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "Exclusive",
+        "ICONIQ",
+        "Index Ventures",
+        "Palantir"
+      ],
+      "id": "ad2b6a1baae9dc31a6cdf208c705c60a",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+      "published": "2026-12-10T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "98d7fe7a6fe1223dd0ca7e8987c66226",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what&#8230;",
+      "published": "2026-12-10T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Roundtables",
+        "Subscriber-Only Stories"
+      ],
+      "id": "0f5a079cb678752b64f50f52504af507",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "summary": "",
+      "published": "2026-12-10T19:15:09+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "6def0ecf69168ed247569e64f106b428",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "published": "2026-12-10T15:05:52+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "705a57f97bcd4576f68d3ab0e13236a2",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "summary": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "5274b539b7c4f8c30eb5c3f3ea7ec3ce",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "summary": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "d4262722286faa0832cdd94736ff4e77",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "summary": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "f4636e0c11615c7e918168e0e303364c",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-10"
+    },
     {
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
