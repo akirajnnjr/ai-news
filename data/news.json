@@ -1,7 +1,85 @@
 {
-  "last_updated": "2026-12-11T05:31:21.932508+08:00",
-  "total": 4018,
+  "last_updated": "2026-12-11T20:47:23.783944+08:00",
+  "total": 4023,
   "news": [
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "published": "2026-12-11T07:41:20+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "instinct",
+        "muse",
+        "WhatsApp"
+      ],
+      "id": "e3da2b1cc78f9f6452632e977e969f1e",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "published": "2026-12-11T00:55:42+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "TC",
+        "nvidia"
+      ],
+      "id": "4d2695f2692d4e8add009ac5e8ce31e4",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will&#8230;",
+      "published": "2026-12-11T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Culture",
+        "App",
+        "TR10 2027"
+      ],
+      "id": "6dd94389106edccb667d340e7d3aefd2",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
+      "published": "2026-12-11T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Biotechnology and health",
+        "App",
+        "Summary",
+        "The Checkup"
+      ],
+      "id": "752b5aac0e8b6c194b2ed0dbe6bbddce",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "831fea8e766d706bdcf6cc13a891777b",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
