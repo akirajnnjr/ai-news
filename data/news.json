@@ -1,7 +1,136 @@
 {
-  "last_updated": "2026-12-11T20:47:23.783944+08:00",
-  "total": 4023,
+  "last_updated": "2026-12-12T06:33:25.329809+08:00",
+  "total": 4031,
   "news": [
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "published": "2026-12-11T21:21:37+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "Broadcom",
+        "vmware"
+      ],
+      "id": "71c0b60542aa00e4677ec46ae49182bf",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "published": "2026-12-11T20:57:05+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Climate",
+        "data centers",
+        "SpaceX",
+        "xAI"
+      ],
+      "id": "57545ea791bbe1b069839f108684d0ac",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "published": "2026-12-11T16:10:27+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Climate",
+        "data centers",
+        "heat pumps",
+        "Karman Industries"
+      ],
+      "id": "741d6d55d773de354fdff2def6ba97f7",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "published": "2026-12-11T16:05:06+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "In Brief",
+        "national security"
+      ],
+      "id": "aa77599443c707ab0e7bfa9907bd00f4",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "published": "2026-12-11T15:59:27+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "In Brief",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "83c744f8439f490ee803c0cd58330f71",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+      "published": "2026-12-11T18:23:07+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "6337ac70378b8131b348083f373057f4",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.&#160; That’s the hope of&#8230;",
+      "published": "2026-12-11T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "2f6290b25363164895773a0ee8a0543b",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "2e7622819152eabcba61b4bbca93c5aa",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-11"
+    },
     {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
