@@ -1,7 +1,59 @@
 {
-  "last_updated": "2026-12-12T20:57:19.780003+08:00",
-  "total": 4032,
+  "last_updated": "2026-12-13T05:09:46.383159+08:00",
+  "total": 4035,
   "news": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "published": "2026-12-12T20:50:56+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "alexandr wang",
+        "Google",
+        "Mercor"
+      ],
+      "id": "a0075ef5747708f05fb66a14d7e6a1a2",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12T18:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "whistleblower",
+        "OpenAI",
+        "Anthropic",
+        "ai safety",
+        "encode"
+      ],
+      "id": "63ba25e1d0dde6b7c7b0672150b5df09",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-13"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12T17:27:55+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "OpenAI"
+      ],
+      "id": "2b52324bc70ff2751eded96823e789ff",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-13"
+    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
