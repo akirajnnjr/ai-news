@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-12T06:33:25.329809+08:00",
-  "total": 4031,
+  "last_updated": "2026-12-12T20:57:19.780003+08:00",
+  "total": 4032,
   "news": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "published": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "delivery robots",
+        "DoorDash",
+        "robots",
+        "zoox"
+      ],
+      "id": "d319b8d2970b0172cc4216ed449154ef",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-12"
+    },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
