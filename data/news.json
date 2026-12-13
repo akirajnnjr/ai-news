@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-13T05:09:46.383159+08:00",
-  "total": 4035,
+  "last_updated": "2026-12-14T04:30:22.195403+08:00",
+  "total": 4038,
   "news": [
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "published": "2026-12-13T19:33:17+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Anthropic"
+      ],
+      "id": "aed9de7eb9d1fa2b4c5aa25d66f66b89",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "published": "2026-12-13T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Social"
+      ],
+      "id": "5d30da70d85ef732242c55d228f8d167",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "published": "2026-12-13T15:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Security",
+        "AI"
+      ],
+      "id": "c1ddc7f8d26c10defa1d5b3949aa08e2",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-13"
+    },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
