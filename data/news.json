@@ -1,7 +1,40 @@
 {
-  "last_updated": "2026-12-14T04:30:22.195403+08:00",
-  "total": 4038,
+  "last_updated": "2026-12-14T19:33:14.411193+08:00",
+  "total": 4040,
   "news": [
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "published": "2026-12-13T21:51:05+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Gadgets",
+        "Hardware",
+        "Apple"
+      ],
+      "id": "4c30be39fa34fedc9e77bfbe17991d44",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+      "published": "2026-12-14T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence"
+      ],
+      "id": "1b9ca41ad256975f4e57afada566cbf1",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-14"
+    },
     {
       "title": "Claude users’ biggest request is AI safety",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
