@@ -1,7 +1,165 @@
 {
-  "last_updated": "2026-12-14T19:33:14.411193+08:00",
-  "total": 4040,
+  "last_updated": "2026-12-15T07:43:36.701539+08:00",
+  "total": 4050,
   "news": [
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "published": "2026-12-14T21:38:06+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "Security",
+        "exploits",
+        "IIS",
+        "NemesIIS",
+        "vulnerabilities"
+      ],
+      "id": "c104ce355660b496d62275965fb6c9b6",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "published": "2026-12-14T20:41:52+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Perplexity"
+      ],
+      "id": "cd24a8143497d693e0abc5cb24dc1b5c",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "published": "2026-12-14T19:38:11+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI"
+      ],
+      "id": "7fe9354fb1e6ea30b330803da2663432",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "published": "2026-12-14T19:32:28+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Apple",
+        "iOS"
+      ],
+      "id": "487d5a039db653c92de17b09cb8ae3c9",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "published": "2026-12-14T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "chips",
+        "data centers"
+      ],
+      "id": "a9a887eaf72bf5a24af7552cf293a6ca",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "published": "2026-12-14T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Google",
+        "instinct"
+      ],
+      "id": "84738908e4fe700b62bd441d529b0c36",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "published": "2026-12-13T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Social",
+        "ai slop"
+      ],
+      "id": "bc1db1db64627336fdf02c85a49c2c6c",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+      "published": "2026-12-14T18:07:49+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "The Algorithm"
+      ],
+      "id": "462d659d4dc280aab7fc27650b21391f",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
+      "published": "2026-12-14T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "38762b89525d8c03666b4a43430f5017",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "",
+      "published": "2026-12-14T21:49:44+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "ca8574c144c4a00677ab754764b54829",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-15"
+    },
     {
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
