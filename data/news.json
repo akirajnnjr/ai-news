@@ -1,7 +1,42 @@
 {
-  "last_updated": "2026-12-16T09:40:42.006733+08:00",
-  "total": 4069,
+  "last_updated": "2026-12-16T18:34:22.036135+08:00",
+  "total": 4071,
   "news": [
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "published": "2026-12-16T03:42:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "ai agent",
+        "Meta"
+      ],
+      "id": "dde77097629d267965545403ddfe0099",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
+      "published": "2026-12-16T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Uncategorized",
+        "AI",
+        "AI at Work",
+        "App",
+        "artificial intelligence"
+      ],
+      "id": "de27f570f3e1711cb1950398d445e3b5",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
