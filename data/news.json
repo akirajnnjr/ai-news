@@ -1,7 +1,144 @@
 {
-  "last_updated": "2026-12-16T18:34:22.036135+08:00",
-  "total": 4071,
+  "last_updated": "2026-12-17T00:24:49.922493+08:00",
+  "total": 4080,
   "news": [
+    {
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "published": "2026-12-16T15:54:58+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Fundraising",
+        "Fintech",
+        "Ramp"
+      ],
+      "id": "63e7626a47285e4465e772a323ff9469",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "published": "2026-12-16T15:34:04+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Instagram",
+        "Meta",
+        "teen safety"
+      ],
+      "id": "9733d5e289f9ccc7ab35ee52a6857e6d",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "published": "2026-12-16T14:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Adobe",
+        "photoshop",
+        "Generative AI"
+      ],
+      "id": "e6e5333c2bf5fb57e42ffef9cc60cd48",
+      "mapped_category": "LLM",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+      "published": "2026-12-16T14:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "a82216f2f3c17899b81d5efc5d7a8a1f",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+      "published": "2026-12-16T14:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "Summary"
+      ],
+      "id": "3987f4a3c60d01ce403f45a7b7fbf425",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "published": "2026-12-16T13:30:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "2d1e65c598c2fa836cccf23892c4b710",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "sponsored"
+      ],
+      "id": "331df55f125fce4f3338dedbf124b7f2",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "summary": "",
+      "published": "2026-12-16T12:20:44+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "0dc695fb327ba232d620e686e1c4d501",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "summary": "",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "588ba285b0b80d49ea5c34befc6143b2",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-16"
+    },
     {
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
