@@ -1,7 +1,167 @@
 {
-  "last_updated": "2026-12-17T00:24:49.922493+08:00",
-  "total": 4080,
+  "last_updated": "2026-12-17T11:53:45.601060+08:00",
+  "total": 4089,
   "news": [
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "published": "2026-12-17T01:09:22+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "agents",
+        "Meta",
+        "muse"
+      ],
+      "id": "bb86d3d2955f5d1af67c595d129a8873",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "published": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "id": "ced3bc7080bfe395440d9266a4f57f99",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "published": "2026-12-16T22:01:11+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "gemini",
+        "Google",
+        "hacking"
+      ],
+      "id": "a607d9f6450bbd21a18580f2b842e8ec",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "published": "2026-12-16T20:48:54+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic",
+        "Google",
+        "lawsuit",
+        "OpenAI"
+      ],
+      "id": "8af16e2ba82b5375db380e887c410ac4",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "published": "2026-12-16T20:40:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "China",
+        "Donald Trump",
+        "Jensen Huang",
+        "Megaspeed",
+        "nvidia"
+      ],
+      "id": "2f8a35045f8633b6649bf65cb01d54e2",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "published": "2026-12-16T20:38:07+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Gadgets",
+        "ai glasses",
+        "Meta",
+        "muse",
+        "smartglasses"
+      ],
+      "id": "f0c8861f0b63ce061b16be2f06840a0d",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "published": "2026-12-16T19:13:34+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "agents",
+        "fundraising",
+        "In Brief",
+        "Startups",
+        "venture capital"
+      ],
+      "id": "e864e91271be7b2d3cbb3dd360f1903b",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "published": "2026-12-16T18:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "cognition"
+      ],
+      "id": "30425e32d4964bf5ef392ca0d4eda83d",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "published": "2026-12-16T17:39:53+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Google",
+        "Search"
+      ],
+      "id": "20aa607539038c2b742061eb80031b76",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
     {
       "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
