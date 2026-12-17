@@ -1,7 +1,57 @@
 {
-  "last_updated": "2026-12-17T11:53:45.601060+08:00",
-  "total": 4089,
+  "last_updated": "2026-12-17T19:59:34.335958+08:00",
+  "total": 4092,
   "news": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "published": "2026-12-17T04:53:24+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "Higgsfield AI",
+        "ai video"
+      ],
+      "id": "6548855c1680126f014db313f8882b99",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
+      "published": "2026-12-17T11:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Climate change and energy",
+        "App",
+        "Summary",
+        "The Spark"
+      ],
+      "id": "f1164db38a17869c97912c26c68828c1",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "published": "2026-12-17T09:40:09+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Artificial intelligence",
+        "App",
+        "Summary"
+      ],
+      "id": "f72073fbb012fc26e32175cf4b9186d9",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-17"
+    },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
