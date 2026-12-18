@@ -1,7 +1,349 @@
 {
-  "last_updated": "2026-12-17T19:59:34.335958+08:00",
-  "total": 4092,
+  "last_updated": "2026-12-18T11:11:18.205837+08:00",
+  "total": 4114,
   "news": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "published": "2026-12-18T01:32:25+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "TC"
+      ],
+      "id": "aa114080021af83de0477b2cba50a02e",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "published": "2026-12-18T01:02:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "Startups",
+        "AI",
+        "deep tech"
+      ],
+      "id": "e4e38903430f0763592bbeb5710a3094",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "published": "2026-12-17T22:16:36+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Grok"
+      ],
+      "id": "0ce5ba104633795d0ac3824f548f1f2c",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "published": "2026-12-17T20:58:38+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "Anthropic",
+        "Google",
+        "Mercor",
+        "OpenAI"
+      ],
+      "id": "ea513bf8890bcfc83bb6be99e7020809",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "published": "2026-12-17T20:52:29+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Howard Lutnick",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "id": "f06ee808a040e5774a532027c8eec672",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "published": "2026-12-17T19:55:41+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "TC",
+        "export",
+        "Howard Lutnick",
+        "nvidia"
+      ],
+      "id": "18966823ae066f6b377bdb9fa755c9fa",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
+      "published": "2026-12-17T19:30:32+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Hardware",
+        "Robotics",
+        "Exclusive"
+      ],
+      "id": "292e3077781ceabda6bb6502e12562ed",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "published": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "deepseek",
+        "mistral",
+        "open source",
+        "open weight"
+      ],
+      "id": "bf4e9cd2fa84ca92520f47ef835f1adf",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "published": "2026-12-17T18:09:35+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps"
+      ],
+      "id": "d20e4172c58ea0b8aa78165232f11c81",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "published": "2026-12-17T18:00:31+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Meta",
+        "meta superintelligence lab"
+      ],
+      "id": "af6887151699efb280b37cc85c601f9b",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "published": "2026-12-17T18:00:08+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "voice AI",
+        "Anthropic",
+        "Claude"
+      ],
+      "id": "591d6cee62db66c4fdebf32360bdb229",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "published": "2026-12-17T17:42:57+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI"
+      ],
+      "id": "a69c944cc2bd63952a7b66e51de8a324",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Gadgets",
+        "pocket",
+        "Meeting notetakers"
+      ],
+      "id": "fdd464995a7d82d1d16ad4deb323329f",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "published": "2026-12-17T15:21:16+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "AI chatbots"
+      ],
+      "id": "02d9c210076806b5a1e87dda559a8d5b",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "published": "2026-12-17T14:30:22+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "AI chips",
+        "China",
+        "Commerce Department",
+        "Howard Lutnick",
+        "nvidia"
+      ],
+      "id": "3882458ea7761ce5cad1a5310443065a",
+      "mapped_category": "AI Company",
+      "time_slot": "afternoon",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
+      "published": "2026-12-17T18:30:17+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Biotechnology and health",
+        "App",
+        "Summary"
+      ],
+      "id": "661040b54909cc13ea3c64af555c0770",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+      "published": "2026-12-17T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "97218ef6a88bc0ecdae8dc13dccea17a",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "summary": "",
+      "published": "2026-12-17T22:51:03+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "757955c213b1fc90a416a801909fb491",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "summary": "",
+      "published": "2026-12-17T19:24:18+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "ee648e07b25f26ab3394c21629a66d32",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "published": "2026-12-17T17:52:43+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "5482f6c502726f56a52f4774dc7d82be",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "summary": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "02f8206eb57303cdc71f4bce237a6d8c",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "summary": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "13bea05a421d77f5e990c790b989480b",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-17"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
