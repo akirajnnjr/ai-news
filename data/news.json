@@ -1,7 +1,141 @@
 {
-  "last_updated": "2026-12-18T19:42:11.049248+08:00",
-  "total": 4117,
+  "last_updated": "2026-12-19T11:04:14.845529+08:00",
+  "total": 4125,
   "news": [
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "published": "2026-12-18T22:55:08+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "cloud",
+        "cloud storage",
+        "data center",
+        "PBS"
+      ],
+      "id": "5304104e9049a3930998ddbee3705e2d",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "published": "2026-12-18T17:23:52+00:00",
+      "source": "Ars Technica",
+      "original_categories": [
+        "Biz & IT",
+        "Security",
+        "eCommerce",
+        "fraud",
+        "payment cards",
+        "skimmers"
+      ],
+      "id": "11a428557bbc7efb09b0ec544edd62d7",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "published": "2026-12-18T23:43:27+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Security",
+        "TC",
+        "Venture",
+        "a16z"
+      ],
+      "id": "f66a0a1a227edc420d79ddbb4ea7b625",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "published": "2026-12-18T22:19:44+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Electronic Frontier Foundation",
+        "Google"
+      ],
+      "id": "d4585979f4441154bafb0d827fc20ee1",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "published": "2026-12-18T20:48:26+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "ai safety",
+        "Anthropic",
+        "dario amodei",
+        "jpmorgan",
+        "wall street",
+        "Wells Fargo"
+      ],
+      "id": "0e0621b8ee3c6f2aee71a05b77c3f23e",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "published": "2026-12-18T16:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "ChatGPT",
+        "gemini",
+        "OpenAI"
+      ],
+      "id": "036af853acab83db6cbdc08bc6db70a7",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+      "published": "2026-12-18T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "746b6662d6b83bc44985ea9b10571aa1",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "Hugging Face Blog",
+      "original_categories": [],
+      "id": "bd02d047a25034947a59087abf7b3bf3",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-18"
+    },
     {
       "title": "Why people aren’t always onboard with longevity research",
       "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
