@@ -1,7 +1,40 @@
 {
-  "last_updated": "2026-12-19T11:04:14.845529+08:00",
-  "total": 4125,
+  "last_updated": "2026-12-20T10:49:50.844699+08:00",
+  "total": 4127,
   "news": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "published": "2026-12-19T20:43:28+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "FAA"
+      ],
+      "id": "d833a98998087d39d39f373fd29993ad",
+      "mapped_category": "AI Service",
+      "time_slot": "morning",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "published": "2026-12-19T20:05:57+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Anthropic",
+        "Claude"
+      ],
+      "id": "80b55bc7f09f5c92e0cbffa85cd8e6ec",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-20"
+    },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
