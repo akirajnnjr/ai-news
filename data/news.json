@@ -1,7 +1,90 @@
 {
-  "last_updated": "2026-12-20T10:49:50.844699+08:00",
-  "total": 4127,
+  "last_updated": "2026-12-21T11:06:08.750575+08:00",
+  "total": 4132,
   "news": [
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "published": "2026-12-21T01:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Apps",
+        "Social",
+        "Astrology",
+        "dating",
+        "Tinder"
+      ],
+      "id": "7e12dc6a3163db92441ceef781734acb",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "published": "2026-12-20T21:48:42+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Media & Entertainment"
+      ],
+      "id": "6c602677ac5db2bb8128d4d3e28fb67a",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "published": "2026-12-20T21:05:06+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "elizabeth warren"
+      ],
+      "id": "938a0448a04e9e2d7117777e08aec365",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "published": "2026-12-20T17:26:34+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Media & Entertainment",
+        "ai safety",
+        "Saturday night live"
+      ],
+      "id": "adaeaf42616b70d1a0bf1b53f5515d42",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "published": "2026-12-20T16:10:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "TC",
+        "Venture",
+        "AI"
+      ],
+      "id": "1ff1f6219ebb1b8d12b6338a8cbd7125",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-21"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
