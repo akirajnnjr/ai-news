@@ -1,7 +1,36 @@
 {
-  "last_updated": "2026-12-21T11:06:08.750575+08:00",
-  "total": 4132,
+  "last_updated": "2026-12-21T21:41:37.299531+08:00",
+  "total": 4134,
   "news": [
+    {
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
+      "published": "2026-12-21T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "The Download"
+      ],
+      "id": "9fc08736326d4545082f7c3b58580260",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+      "published": "2026-12-21T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Humans and technology",
+        "App"
+      ],
+      "id": "3077fc10975462e672a3ecd21eeae7ef",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-21"
+    },
     {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
