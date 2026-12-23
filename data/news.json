@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-23T11:59:54.199784+08:00",
-  "total": 4157,
+  "last_updated": "2026-12-23T20:48:12.469653+08:00",
+  "total": 4158,
   "news": [
+    {
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a postdoctoral&#8230;",
+      "published": "2026-12-23T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Space",
+        "App"
+      ],
+      "id": "76fdafa87b8cf9163fb7ba74dd0dea70",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-23"
+    },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
