@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-27T11:24:56.192612+08:00",
-  "total": 4174,
+  "last_updated": "2026-12-28T11:53:11.599923+08:00",
+  "total": 4177,
   "news": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "published": "2026-12-27T22:15:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Government & Policy",
+        "Donald Trump"
+      ],
+      "id": "f1be339b14042ed98e841c89b105b526",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "2026-12-27T19:32:22+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Security",
+        "cryptography",
+        "gemini",
+        "Google"
+      ],
+      "id": "9cf3196e7a8fac3b18118b750cf3448d",
+      "mapped_category": "LLM",
+      "time_slot": "morning",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "published": "2026-12-27T17:00:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Security",
+        "AI cybersecurity tools",
+        "asia pacific",
+        "Australia",
+        "China",
+        "cybersecurity",
+        "Japan",
+        "security",
+        "Security Breach",
+        "security threats",
+        "Singapore",
+        "south korea"
+      ],
+      "id": "f25f5346bd8317d2f43d07ae09bf2c6e",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-28"
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
