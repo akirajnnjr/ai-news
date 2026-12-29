@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-28T22:58:26.767142+08:00",
-  "total": 4180,
+  "last_updated": "2026-12-29T13:16:53.899908+08:00",
+  "total": 4183,
   "news": [
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "published": "2026-12-28T22:30:28+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI"
+      ],
+      "id": "299ab4d00e3592296f1b6b90628bdf83",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published": "2026-12-28T21:27:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "OpenAI",
+        "Anthropic",
+        "ai safety"
+      ],
+      "id": "25bb7aaa7797845161f699341ca4471d",
+      "mapped_category": "AI Application",
+      "time_slot": "morning",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published": "2026-12-28T20:33:01+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "Startups",
+        "OpenAI",
+        "TechCrunch Disrupt"
+      ],
+      "id": "3352176bbec7dfb39501ba21cfab6876",
+      "mapped_category": "AI Company",
+      "time_slot": "morning",
+      "date": "2026-12-29"
+    },
     {
       "title": "2026 was the year that AI changed security forever",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
