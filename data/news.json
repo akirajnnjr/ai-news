@@ -1,7 +1,38 @@
 {
-  "last_updated": "2026-12-29T13:16:53.899908+08:00",
-  "total": 4183,
+  "last_updated": "2026-12-29T22:07:12.489739+08:00",
+  "total": 4185,
   "news": [
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+      "published": "2026-12-29T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Space",
+        "App",
+        "MIT Technology Review Explains"
+      ],
+      "id": "7b3d4ee09d2c1bd21e4029cd965b20ab",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+      "published": "2026-12-29T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Computing",
+        "App"
+      ],
+      "id": "a7914a6ef4e9b950b5e13da441da7687",
+      "mapped_category": "AI Service",
+      "time_slot": "afternoon",
+      "date": "2026-12-29"
+    },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
