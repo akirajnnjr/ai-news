@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-30T21:17:49.739921+08:00",
-  "total": 4193,
+  "last_updated": "2026-12-31T12:19:15.622664+08:00",
+  "total": 4194,
   "news": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "published": "2026-12-30T15:27:00+00:00",
+      "source": "TechCrunch AI",
+      "original_categories": [
+        "AI",
+        "evergreen",
+        "Google",
+        "google docs",
+        "google gemini"
+      ],
+      "id": "524361ee29081b8a96c8a8e775c13656",
+      "mapped_category": "LLM",
+      "time_slot": "afternoon",
+      "date": "2026-12-30"
+    },
     {
       "title": "Job titles of the future: Neural implant trainer",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
