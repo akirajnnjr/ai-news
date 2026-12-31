@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-31T12:19:15.622664+08:00",
-  "total": 4194,
+  "last_updated": "2026-12-31T21:35:29.654546+08:00",
+  "total": 4195,
   "news": [
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
+      "published": "2026-12-31T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Climate change and energy",
+        "App"
+      ],
+      "id": "729edae9598bdfb8654cf43d3a29d4cf",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2026-12-31"
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
