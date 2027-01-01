@@ -1,7 +1,23 @@
 {
-  "last_updated": "2027-01-01T12:38:03.759188+08:00",
-  "total": 4198,
+  "last_updated": "2027-01-01T22:03:40.548391+08:00",
+  "total": 4199,
   "news": [
+    {
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#8230;",
+      "published": "2027-01-01T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "original_categories": [
+        "Biotechnology and health",
+        "App",
+        "fiction"
+      ],
+      "id": "1feae2cc47b4948d57b8fe76b0be0a04",
+      "mapped_category": "AI Application",
+      "time_slot": "afternoon",
+      "date": "2027-01-01"
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
